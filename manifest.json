@@ -1,0 +1,27 @@
+{
+  "name": "キョウカショタイオウ｜教科書ページの配当表",
+  "short_name": "キョウカショタイオウ",
+  "description": "単元ごとの教科書のページと時間数を入れ、授業のある曜日・休みの日を決めると、「何時間目に何ページから何ページ」「その日は何月何日」の配当表ができます。ページごとに時間を手で直すことも。「p.52はいつ？」「12月15日は何ページ？」をすぐ調",
+  "id": "/kyoukasho-taiou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4d7c0f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
